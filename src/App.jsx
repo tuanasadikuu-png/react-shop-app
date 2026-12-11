@@ -1,20 +1,20 @@
 
-import { Routes, route } from 'react-router-dom'
-import './App.css'
-import Home from './pages/Home.jsx'
-import Login from './pages/Login.jsx'
-import Register from './pages/Register.jsx'
-import Products from './pages/Products.jsx'
-import NotFound from './pages/NotFound.jsx'
-import Card from './pages/Card.jsx'
+import { Routes, Route } from 'react-router-dom'
+import Home from './pages/Home'
+import Login from './pages/Login'
+import Register from './pages/Register'
+import Products from './pages/Products'
+import NotFound from './pages/NotFound'
+import Card from './pages/Card'
+import Navbar from './components/Navbar'
 
 
 function App() {
 
 
   return (
-    <div className="flex flex-col items-center justify-center h-screen">
-      <h1>Navbar</h1>
+    <div className="flex flex-col bg-slate-50 text-slate-900 min-h-screen">
+      <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/login" element={<Login />} />
